@@ -1,0 +1,10 @@
+[
+  {"sku": "BEB-001", "nombre": "Agua mineral sin gas 625 ml", "categoria": "bebidas", "unidad": "paquete x 15", "precio": "18.50", "activo": true},
+  {"sku": "BEB-002", "nombre": "Gaseosa cola 3 L", "categoria": "bebidas", "unidad": "paquete x 6", "precio": "52.90", "activo": true},
+  {"sku": "BEB-003", "nombre": "Jugo de durazno 1 L", "categoria": "bebidas", "unidad": "caja x 12", "precio": "46.80", "activo": true},
+  {"sku": "ABA-001", "nombre": "Arroz extra 5 kg", "categoria": "abarrotes", "unidad": "saco x 5", "precio": "112.00", "activo": true},
+  {"sku": "ABA-002", "nombre": "Aceite vegetal 900 ml", "categoria": "abarrotes", "unidad": "caja x 12", "precio": "98.40", "activo": true},
+  {"sku": "ABA-003", "nombre": "Fideo spaghetti 500 g", "categoria": "abarrotes", "unidad": "paca x 20", "precio": "54.00", "activo": false},
+  {"sku": "LIM-001", "nombre": "Detergente en polvo 2 kg", "categoria": "limpieza", "unidad": "paca x 6", "precio": "89.70", "activo": true},
+  {"sku": "CUI-001", "nombre": "Jabón de tocador 90 g", "categoria": "cuidado personal", "unidad": "caja x 48", "precio": "67.20", "activo": true}
+]

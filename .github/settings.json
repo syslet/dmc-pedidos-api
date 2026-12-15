@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "uv run python -m pytest",
+      "uv run python -m ruff",
+      "uv sync",
+      "git status",
+      "git diff",
+      "git log"
+    ],
+    "ask": [
+      "git commit",
+      "uv add"
+    ],
+    "deny": [
+      "git push",
+      "read(.env)",
+      "read(.env.*)",
+      "write(specs/**)",
+      "write(data/**)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "type": "command",
+        "command": "uv run python .github/hooks/post_edit.py",
+        "matcher": "^(Edit|Write)$"
+      }
+    ]
+  }
+}
