@@ -1,0 +1,13 @@
+[
+  {"sku": "BEB-001", "almacen": "LIM", "fisico": 120, "reservado": 20},
+  {"sku": "BEB-001", "almacen": "AQP", "fisico": 40, "reservado": 10},
+  {"sku": "BEB-002", "almacen": "LIM", "fisico": 15, "reservado": 18},
+  {"sku": "BEB-002", "almacen": "AQP", "fisico": 30, "reservado": 0},
+  {"sku": "BEB-003", "almacen": "LIM", "fisico": 60, "reservado": 5},
+  {"sku": "ABA-001", "almacen": "LIM", "fisico": 200, "reservado": 35},
+  {"sku": "ABA-001", "almacen": "AQP", "fisico": 80, "reservado": 0},
+  {"sku": "ABA-002", "almacen": "LIM", "fisico": 90, "reservado": 12},
+  {"sku": "ABA-003", "almacen": "LIM", "fisico": 50, "reservado": 0},
+  {"sku": "LIM-001", "almacen": "AQP", "fisico": 25, "reservado": 5},
+  {"sku": "CUI-001", "almacen": "LIM", "fisico": 30, "reservado": 5}
+]

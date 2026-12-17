@@ -1,0 +1,6 @@
+[
+  {"ruc": "20512345678", "razon_social": "Bodega Doña Rosa E.I.R.L.", "segmento": "BODEGA", "linea_credito": "5000.00", "credito_usado": "3200.00", "deuda_vencida": "0.00"},
+  {"ruc": "20498765432", "razon_social": "Minimarket El Sol S.A.C.", "segmento": "MINIMARKET", "linea_credito": "12000.00", "credito_usado": "4100.00", "deuda_vencida": "350.00"},
+  {"ruc": "10456789123", "razon_social": "Juan Quispe Huamán", "segmento": "BODEGA", "linea_credito": "2000.00", "credito_usado": "2150.00", "deuda_vencida": "0.00"},
+  {"ruc": "20601234567", "razon_social": "Distribuidora Santa Clara S.A.C.", "segmento": "MAYORISTA", "linea_credito": "30000.00", "credito_usado": "0.00", "deuda_vencida": "0.00"}
+]
