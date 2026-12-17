@@ -13,9 +13,7 @@ def test_ca_04_1_reserva_exitosa(cliente) -> None:
 
     stock = cliente.get("/api/v1/stock/BEB-001")
     assert stock.status_code == 200
-    lim = next(
-        item for item in stock.json()["almacenes"] if item["almacen"] == "LIM"
-    )
+    lim = next(item for item in stock.json()["almacenes"] if item["almacen"] == "LIM")
     assert lim["reservado"] == 50
     assert lim["disponible"] == 70
 
@@ -31,10 +29,7 @@ def test_ca_04_2_stock_insuficiente_sin_cambio(cliente) -> None:
 
     assert response.status_code == 409
     assert response.json() == {
-        "detail": (
-            "Stock insuficiente de BEB-001 en LIM: "
-            "disponible 100, solicitado 150"
-        )
+        "detail": ("Stock insuficiente de BEB-001 en LIM: disponible 100, solicitado 150")
     }
 
     despues = cliente.get("/api/v1/stock/BEB-001")

@@ -2,7 +2,7 @@
 
 ## Convenciones
 
-Sigue la spec técnica enlazada: @specs/01-convenciones.md
+Sigue la spec técnica @specs/01-convenciones.md y la historia @specs/03-historias-sesion2.md.
 
 ## Comandos
 
@@ -12,7 +12,6 @@ Sigue la spec técnica enlazada: @specs/01-convenciones.md
 | Correr los tests | `uv run python -m pytest -q` |
 | Revisar estilo | `uv run python -m ruff check .` y `uv run python -m ruff format --check .` |
 | Levantar la API | `uv run uvicorn app.main:app --reload` |
-
 En Windows se usa `python -m pytest` porque Smart App Control puede bloquear `pytest.exe`.
 
 ## Arquitectura innegociable
@@ -31,11 +30,9 @@ Las dependencias van siempre **api → services → repositories → domain**, n
 
 ## Cómo trabajamos
 
-1. Planifica primero y luego implementa.
-2. Crea un test por cada criterio de aceptación y pon su ID en el docstring:
-   `"""CA-XX.Y ..."""`.
-3. Si un test falla, corrige el código; no cambies el test salvo que haya cambiado la spec.
-
+1. Para cada HU, ejecuta primero `/hu-a-tests HU-xx` y deja los tests en rojo.
+2. Después prepara el plan en modo plan y luego implementa; cada test lleva su ID en el docstring (`"""CA-XX.Y ..."""`).
+3. No edites los tests de criterios para hacerlos pasar; corrige el código. Termina cada tarea con `/verificar`.
 ## Nunca
 
 - Editar `specs/` o `data/`.

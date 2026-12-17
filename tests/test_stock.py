@@ -31,9 +31,7 @@ def test_ca_03_3_reservado_mayor_que_fisico(cliente) -> None:
     response = cliente.get("/api/v1/stock/BEB-002")
 
     assert response.status_code == 200
-    lim = next(
-        item for item in response.json()["almacenes"] if item["almacen"] == "LIM"
-    )
+    lim = next(item for item in response.json()["almacenes"] if item["almacen"] == "LIM")
     assert lim["disponible"] == 0
     assert lim["disponible"] >= 0
 
